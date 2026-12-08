@@ -59,6 +59,53 @@
     }
   }
   
+  #individual-schedules { margin-top: 4rem; }
+  #individual-schedules .schedule-controls { margin: 2rem 0; }
+  #individual-schedules .schedule-controls button { margin: 5px; white-space: normal; }
+  #individual-schedules .tournament-group { margin-bottom: 24px; border: 1px solid #ddd; border-radius: 10px; overflow: hidden; background: #f3f3f3; }
+  #individual-schedules .tournament-group > .card-header { background: #DD1F3A; color: #fff; }
+  #individual-schedules .tournament-group h3 { margin: 0; color: inherit; font-size: 2rem; }
+  #individual-schedules .tournament-group-body { padding: 14px; }
+  #individual-schedules .tournament-schedule { margin: 0 0 10px; border: 1px solid #ddd; border-left: 4px solid #DD1F3A; border-radius: 7px; background: #fff; }
+  #individual-schedules .tournament-schedule:last-child { margin-bottom: 0; }
+  #individual-schedules summary { position: relative; padding: 14px 45px 14px 14px; cursor: pointer; color: #222; font-weight: 700; list-style: none; }
+  #individual-schedules summary::-webkit-details-marker { display: none; }
+  #individual-schedules summary::after { content: ''; position: absolute; right: 18px; top: 50%; width: 10px; height: 10px; border-right: 3px solid #DD1F3A; border-bottom: 3px solid #DD1F3A; transform: translateY(-70%) rotate(45deg); }
+  #individual-schedules details[open] > summary::after { transform: translateY(-20%) rotate(225deg); }
+  #individual-schedules summary:focus-visible { outline: 2px solid #DD1F3A; outline-offset: -2px; }
+  #individual-schedules .tournament-content { padding: 0 14px 14px; }
+  #individual-schedules table { margin-bottom: 0; font-size: 1.4rem; }
+  #individual-schedules table th { background: #292929; color: #fff; }
+  #individual-schedules table tbody tr:nth-child(odd) { background: #fff; }
+  #individual-schedules table tbody tr:nth-child(even) { background: #f5f5f5; }
+  #individual-schedules .scheduling-note { padding: 15px; margin-top: 14px; background: #fff; border: 1px solid #ddd; border-radius: 7px; }
+  #individual-schedules .general-scheduling { background: #f3f3f3; border-left: 4px solid #DD1F3A; padding: 20px; }
+  #individual-schedules .scheduling-note h4 { margin: 0 0 10px; color: #222; font-weight: 700; }
+  #individual-schedules .scheduling-note p:last-child { margin-bottom: 0; }
+  @media (max-width: 600px) {
+    #individual-schedules .tournament-group-body { padding: 9px; }
+    #individual-schedules .tournament-content { padding: 0 9px 9px; }
+    #individual-schedules table { font-size: 1.3rem; }
+  }
+  @media print {
+    #navigation, .schedule-controls, #event-banner, #home-bg-parallax, .footer, .scroll-to-top { display: none !important; }
+    #schedule { width: 100%; padding: 0; margin: 0; }
+    #schedule .card { transform: none; box-shadow: none; }
+    #schedule .tournament-schedule { break-inside: avoid; page-break-inside: avoid; }
+    #schedule .tournament-schedule::details-content { display: block; content-visibility: visible; }
+    #schedule .tournament-content { display: block !important; }
+    #schedule .table-responsive { overflow: visible; }
+    #schedule table { break-inside: avoid; page-break-inside: avoid; }
+    #schedule h2, #schedule h3, #schedule summary { break-after: avoid; }
+    #individual-schedules .tournament-group { overflow: visible; border: 0; background: #fff !important; }
+    #individual-schedules .tournament-group > .card-header,
+    #individual-schedules table th,
+    #individual-schedules table tbody tr { background: #fff !important; color: #000 !important; }
+    #individual-schedules .tournament-group-body { padding: 0; }
+    #individual-schedules .tournament-schedule { border: 1px solid #bbb; }
+    #individual-schedules summary::after { display: none; }
+    #individual-schedules .scheduling-note { break-inside: avoid; page-break-inside: avoid; background: #fff !important; border-color: #bbb; }
+  }
   </style>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
@@ -66,7 +113,7 @@
 
   <title>Schedule | ERBGC</title>
   <link rel="shortcut icon" href="../res/images/favicon.ico">
-  <meta name="description" content="Schedule of English Riviera Backgammon Congress. ERBGC, English Riviera Backgammon Congress February 2026.">
+  <meta name="description" content="Schedule of English Riviera Backgammon Congress. ERBGC, English Riviera Backgammon Congress February 2027.">
   <meta name="keywords" content="English, Riviera, Backgammon, Congress">
 
   <meta name="theme-color" content="#000">
@@ -121,38 +168,24 @@
       </div>
     </nav>
   <section id="schedule" class="container my-5">
-    <div class="text-center" role="note" aria-label="Page update notice" style="margin:0 0 30px; padding:24px; background-color:#fff0a6; color:#382b00; border:3px solid #d49b00; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.15); font-size:20px; font-weight:700; line-height:1.6;">
-      <i class="fa fa-wrench" aria-hidden="true" style="font-size:32px; display:block; margin-bottom:12px;"></i>
-      This page is currently out of date and is being worked on. The updated information page will be available soon
-    </div>
-  <h2 class="text-center mb-5">Tournament Schedule</h2>
-  <p class="text-center mb-5">The schedule for the backgammon tournament is outlined below. The organizers reserve the right to make changes at any time without notice.</p>
-  <div class="text-center" style="margin: 3rem 0;">
-    <div 
-      class="rounded" 
-      style="max-width: 800px; margin: auto; border: 6px solid #DD1F3A; background-color: #f8f9fa; padding: 2rem;">
-      <p class="d-flex justify-content-center align-items-center mb-0">
-        <i class="fa-solid fa-dice fa-2xl text-dark me-3"></i>
-        <span class="fw-bold text-dark" style="font-size: 1.8rem; line-height: 1.5;">
-          <strong>Throughout the tournament:</strong> There will be 8-player DMP, Speedgammon, Switchgammon, and Tapa events, subject to demand.
-        </span>
-      </p>
-    </div>
-  </div>
+  <h2 class="text-center mb-5">Weekend Schedule</h2>
+  <p class="text-center">19th to 21st February 2027</p>
+  <p class="text-center mb-5">The organisers may amend the schedule at any time without prior notice.</p>
   <div class="row text-center">
     <div class="col-md-4 mb-4">
       <div class="card">
         <div class="card-header bg-primary text-white">
           <h3>Day 1</h3>
-          <p>(Friday - February 20th)</p>
+          <p>(Friday – February 19th)</p>
         </div>
         <div class="card-body" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 0.5rem;">
           <ul class="list-unstyled mb-0">
-            <li><i class="fa-regular fa-pen-to-square"></i> <strong>1:00 PM:</strong> Registration opens for all events</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>2:00 PM:</strong> Warmup (5 pts, 8 players) starts</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>4:00 PM:</strong> £10 Jackpot (5 pts, 16 players) starts</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>6:00 PM:</strong> £100 Super Jackpot (9 pts, 16 players) starts</li>
-            <li><i class="fa fa-cutlery"></i> <strong>7:00 PM:</strong> Dinner, bar available</li>
+            <li><i class="fa-regular fa-pen-to-square"></i> <strong>2:00 PM:</strong> Registration opens for all events</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>3:00 PM:</strong> Warm-up Tournament starts</li>
+            <li><i class="fa fa-cutlery"></i> <strong>6:00 PM:</strong> Dinner</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>7:30 PM:</strong> £100 and £50 Super Jackpots start</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>8:00 PM:</strong> Freeroll Tournament starts</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>9:30 PM:</strong> Super Jackpots continue</li>
             <li><i class="fa-solid fa-clock"></i> <strong>11:00 PM:</strong> Play finishes for the day</li>
           </ul>
         </div>
@@ -162,17 +195,16 @@
       <div class="card">
         <div class="card-header bg-primary text-white">
           <h3>Day 2</h3>
-          <p>(Saturday - February 21st)</p>
+          <p>(Saturday – February 20th)</p>
         </div>
         <div class="card-body" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 0.5rem;">
+          <p>Bar available throughout the day.</p>
           <ul class="list-unstyled mb-0">
-            <li><i class="fa fa-cutlery"></i> Buffet and bar throughout the day</li>
             <li><i class="fa-regular fa-pen-to-square"></i> <strong>9:00 AM:</strong> Registration opens</li>
-            <li><i class="fa-solid fa-bullhorn"></i> <strong>9:30 AM:</strong> Announcements</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>9:45 AM:</strong> Saturday qualifying matches begin</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>6:00 PM:</strong> 1-point tie-breaks start</li>
-            <li><i class="fa fa-cutlery"></i> <strong>7:00 PM:</strong> Dinner</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>8:00 PM:</strong> Consultation Doubles (5 pts, 8 teams) starts</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>9:45 AM:</strong> Saturday Qualification starts</li>
+            <li><i class="fa fa-cutlery"></i> <strong>6:00 PM:</strong> Dinner</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>7:50 PM:</strong> Consultation Doubles starts</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>8:00 PM:</strong> Super Jackpots continue</li>
             <li><i class="fa-solid fa-clock"></i> <strong>11:00 PM:</strong> Play finishes for the day</li>
           </ul>
         </div>
@@ -182,26 +214,281 @@
       <div class="card">
         <div class="card-header bg-primary text-white">
           <h3>Day 3</h3>
-          <p>(Sunday - February 22nd)</p>
+          <p>(Sunday – February 21st)</p>
         </div>
         <div class="card-body" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 0.5rem;">
           <ul class="list-unstyled mb-0">
             <li><i class="fa-regular fa-pen-to-square"></i> <strong>9:00 AM:</strong> Registration opens</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>9:45 AM:</strong> Play resumes - Riviera, Torquay, Paignton and Brixham Cups</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>9:45 AM:</strong> Riviera and Paignton Cups start</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>10:00 AM:</strong> Torquay and Brixham Cups start</li>
             <li><i class="fa-solid fa-dice"></i> <strong>11:30 AM:</strong> Livermead and Rew Cups start</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>12:00 PM:</strong> Board Tournament starts (3 pts, £10 to enter)</li>
-            <li><i class="fa-solid fa-dice"></i> <strong>12:45 PM:</strong> Super Last Chance starts</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>12:00 PM:</strong> Board Tournament starts</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>12:30 PM:</strong> DMP, Speedgammon and Switchgammon available</li>
             <li><i class="fa-solid fa-dice"></i> <strong>12:45 PM:</strong> Friday and Saturday events continue as necessary</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>1:50 PM:</strong> Super Last Chance starts</li>
+            <li><i class="fa-solid fa-dice"></i> <strong>5:30 PM:</strong> Super Jackpot finals, Consultation Doubles semi-finals and remaining rounds of the Warm-up and Freeroll tournaments commence, if not already played</li>
             <li><i class="fa fa-flag-checkered"></i> <strong>7:00 PM (approx.):</strong> Finish</li>
             <li><i class="fa fa-cutlery"></i> <strong>7:00 PM:</strong> Dinner for those staying another night</li>
           </ul>
-        </div>        
+        </div>
       </div>
     </div>
   </div>
+  <div id="individual-schedules">
+    <h2 class="text-center">Individual Tournament Schedules</h2>
+    <div class="schedule-controls text-center">
+      <button type="button" class="btn btn-base-color" id="expand-schedules" aria-controls="tournament-list">Expand All</button>
+      <button type="button" class="btn btn-outline-base-color" id="collapse-schedules" aria-controls="tournament-list">Collapse All</button>
+    </div>
+    <div id="tournament-list">
+    <div class="tournament-group">
+      <div class="card-header bg-primary text-white"><h3>Saturday Qualification</h3></div>
+      <div class="tournament-group-body">
+    <details class="tournament-schedule">
+      <summary>Rounds and Shootout</summary>
+      <div class="tournament-content">
 
-  
-  
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Saturday Qualification schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Masters</th><th scope="col">Intermediates</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Saturday</td><td>9:45 AM</td><td>9 pts</td><td>7 pts</td></tr>
+          <tr><td>Round 2</td><td>Saturday</td><td>11:30 AM</td><td>9 pts</td><td>7 pts</td></tr>
+          <tr><td>Round 3</td><td>Saturday</td><td>1:15 PM</td><td>9 pts</td><td>7 pts</td></tr>
+          <tr><td>Round 4</td><td>Saturday</td><td>3:00 PM</td><td>9 pts</td><td>7 pts</td></tr>
+          <tr><td>Round 5</td><td>Saturday</td><td>4:45 PM</td><td>9 pts</td><td>7 pts</td></tr>
+          <tr><td>Shootout</td><td>Saturday</td><td>6:30 PM (approx.)</td><td>1 pt</td><td>1 pt</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+      </div>
+    </div>
+    <div class="tournament-group">
+      <div class="card-header bg-primary text-white"><h3>Sunday – Masters</h3></div>
+      <div class="tournament-group-body">
+    <details class="tournament-schedule">
+      <summary>Riviera Cup</summary>
+      <div class="tournament-content">
+        <p>16 players.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Riviera Cup schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>9:45 AM</td><td>9 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>11:15 AM</td><td>9 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>1:00 PM</td><td>11 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>2:50 PM</td><td>13 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Torquay Cup</summary>
+      <div class="tournament-content">
+
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Torquay Cup schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>10:00 AM</td><td>7 pts</td></tr>
+          <tr><td>Round 2</td><td>Sunday</td><td>11:15 AM</td><td>7 pts</td></tr>
+          <tr><td>Round 3</td><td>Sunday</td><td>12:30 PM</td><td>7 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>1:45 PM</td><td>7 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>3:00 PM</td><td>7 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>4:15 PM</td><td>7 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Livermead Cup</summary>
+      <div class="tournament-content">
+
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Livermead Cup schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>11:30 AM</td><td>5 pts</td></tr>
+          <tr><td>Round 2</td><td>Sunday</td><td>12:45 PM</td><td>5 pts</td></tr>
+          <tr><td>Round 3</td><td>Sunday</td><td>1:40 PM</td><td>5 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>2:35 PM</td><td>5 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>3:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>4:25 PM</td><td>5 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+      </div>
+    </div>
+    <div class="tournament-group">
+      <div class="card-header bg-primary text-white"><h3>Sunday – Intermediates</h3></div>
+      <div class="tournament-group-body">
+    <details class="tournament-schedule">
+      <summary>Paignton Cup</summary>
+      <div class="tournament-content">
+        <p>16 players.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Paignton Cup schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>9:45 AM</td><td>7 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>11:15 AM</td><td>7 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>1:00 PM</td><td>9 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>2:50 PM</td><td>11 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Brixham Cup</summary>
+      <div class="tournament-content">
+
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Brixham Cup schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>10:00 AM</td><td>5 pts</td></tr>
+          <tr><td>Round 2</td><td>Sunday</td><td>11:15 AM</td><td>5 pts</td></tr>
+          <tr><td>Round 3</td><td>Sunday</td><td>12:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>1:45 PM</td><td>5 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>3:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>4:15 PM</td><td>5 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Rew Cup</summary>
+      <div class="tournament-content">
+
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Rew Cup schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>11:30 AM</td><td>3 pts</td></tr>
+          <tr><td>Round 2</td><td>Sunday</td><td>12:45 PM</td><td>3 pts</td></tr>
+          <tr><td>Round 3</td><td>Sunday</td><td>1:40 PM</td><td>3 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>2:35 PM</td><td>3 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>3:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>4:25 PM</td><td>5 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+      </div>
+    </div>
+    <div class="tournament-group">
+      <div class="card-header bg-primary text-white"><h3>Scheduled Side Events</h3></div>
+      <div class="tournament-group-body">
+    <details class="tournament-schedule">
+      <summary>Warm-up Tournament</summary>
+      <div class="tournament-content">
+        <p>Up to 64 players.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Warm-up Tournament schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Friday</td><td>3:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Round 2</td><td>Friday</td><td>4:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Round 3</td><td>Friday</td><td>5:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>5:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>6:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>7:30 PM</td><td>5 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Freeroll Tournament</summary>
+      <div class="tournament-content">
+        <p>Up to 64 players.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Freeroll Tournament schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Friday</td><td>8:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Round 2</td><td>Friday</td><td>9:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Round 3</td><td>Friday</td><td>10:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>5:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>6:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>7:30 PM</td><td>5 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>£100 Super Jackpot</summary>
+      <div class="tournament-content">
+        <p>Up to 16 players.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">£100 Super Jackpot schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Draw</td><td>Friday</td><td>7:30 PM</td><td>—</td></tr>
+          <tr><td>Round 1</td><td>Friday</td><td>7:40 PM</td><td>11 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Friday</td><td>9:30 PM</td><td>11 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Saturday</td><td>8:00 PM</td><td>11 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>5:30 PM</td><td>11 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>£50 Super Jackpot</summary>
+      <div class="tournament-content">
+        <p>Up to 16 players.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">£50 Super Jackpot schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Draw</td><td>Friday</td><td>7:30 PM</td><td>—</td></tr>
+          <tr><td>Round 1</td><td>Friday</td><td>7:40 PM</td><td>11 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Friday</td><td>9:30 PM</td><td>11 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Saturday</td><td>8:00 PM</td><td>11 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>5:30 PM</td><td>11 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Consultation Doubles</summary>
+      <div class="tournament-content">
+        <p>Up to 16 teams.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Consultation Doubles schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Draw</td><td>Saturday</td><td>7:50 PM</td><td>—</td></tr>
+          <tr><td>Round 1</td><td>Saturday</td><td>8:00 PM</td><td>5 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Saturday</td><td>9:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>5:30 PM</td><td>5 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>7:00 PM</td><td>5 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Board Tournament</summary>
+      <div class="tournament-content">
+        <p>£15 entry fee</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Board Tournament schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>&mdash;</td><td>Sunday</td><td>12:00 PM</td><td>3-point matches</td></tr>
+        </tbody></table></div>
+
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Super Last Chance</summary>
+      <div class="tournament-content">
+        <p>32 players. Places allocated in order of registration.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Super Last Chance schedule</caption><thead><tr><th scope="col">Round</th><th scope="col">Day</th><th scope="col">Starting time</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Round 1</td><td>Sunday</td><td>1:50 PM</td><td>3 pts</td></tr>
+          <tr><td>Round 2</td><td>Sunday</td><td>2:25 PM</td><td>3 pts</td></tr>
+          <tr><td>Quarter-finals</td><td>Sunday</td><td>3:00 PM</td><td>3 pts</td></tr>
+          <tr><td>Semi-finals</td><td>Sunday</td><td>3:35 PM</td><td>3 pts</td></tr>
+          <tr><td>Final</td><td>Sunday</td><td>4:10 PM</td><td>3 pts</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+      </div>
+    </div>
+    <div class="tournament-group">
+      <div class="card-header bg-primary text-white"><h3>On-Demand Side Events</h3></div>
+      <div class="tournament-group-body">
+    <details class="tournament-schedule">
+      <summary>DMP</summary>
+      <div class="tournament-content">
+        <p>8-player tournaments, subject to demand.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">DMP availability</caption><thead><tr><th scope="col">Day</th><th scope="col">Available from</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Sunday</td><td>12:30 PM</td><td>1 point</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Speedgammon</summary>
+      <div class="tournament-content">
+        <p>8-player tournaments, subject to demand.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Speedgammon availability</caption><thead><tr><th scope="col">Day</th><th scope="col">Available from</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Sunday</td><td>12:30 PM</td><td>5 points</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <details class="tournament-schedule">
+      <summary>Switchgammon</summary>
+      <div class="tournament-content">
+        <p>8-player tournaments, subject to demand.</p>
+        <div class="table-responsive"><table class="table table-striped table-bordered table-condensed"><caption class="sr-only">Switchgammon availability</caption><thead><tr><th scope="col">Day</th><th scope="col">Available from</th><th scope="col">Match length</th></tr></thead><tbody>
+          <tr><td>Sunday</td><td>12:30 PM</td><td>3 points</td></tr>
+        </tbody></table></div>
+      </div>
+    </details>
+    <div class="scheduling-note">
+      <h4>Flexible play and scheduling priority</h4>
+      <p>These events offer players additional opportunities to enjoy competitive backgammon between their scheduled matches, with the flexibility to play at mutually convenient times.</p>
+      <p>All competitions with scheduled round starting times take priority. Players entering these three events should be prepared for potentially extended waiting times between matches, particularly if they progress to the later rounds.</p>
+    </div>
+      </div>
+    </div>
+    </div>
+    <div class="scheduling-note general-scheduling">
+      <h4>General scheduling information</h4>
+    <p>Players are encouraged to play their matches ahead of the scheduled starting times whenever both opponents are available and agree to do so. Where this is not possible, the published schedule applies.</p>
+    <p>Some side events may continue beyond the approximate Sunday finishing time.</p>
+    </div>
+  </div>
   </section>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
@@ -309,6 +596,31 @@
   <script src="../res/js/jquery.countdown.min.js"></script>
   <script src="../res/js/countdown.js"></script>
 
+<script>
+(function () {
+  var schedules = Array.prototype.slice.call(document.querySelectorAll('#individual-schedules details'));
+  function setAll(open) { schedules.forEach(function (section) { section.open = open; }); }
+  document.getElementById('expand-schedules').addEventListener('click', function () { setAll(true); });
+  document.getElementById('collapse-schedules').addEventListener('click', function () { setAll(false); });
+  var screenState = null;
+  function preparePrint() {
+    if (screenState === null) { screenState = schedules.map(function (section) { return section.open; }); }
+    setAll(true);
+  }
+  function restoreScreen() {
+    if (screenState !== null) {
+      schedules.forEach(function (section, index) { section.open = screenState[index]; });
+      screenState = null;
+    }
+  }
+  window.addEventListener('beforeprint', preparePrint);
+  window.addEventListener('afterprint', restoreScreen);
+  var printMedia = window.matchMedia('print');
+  function printChanged(event) { if (event.matches) { preparePrint(); } else { restoreScreen(); } }
+  if (printMedia.addEventListener) { printMedia.addEventListener('change', printChanged); }
+  else if (printMedia.addListener) { printMedia.addListener(printChanged); }
+}());
+</script>
 </body>
 
 </html>
