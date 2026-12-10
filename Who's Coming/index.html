@@ -41,6 +41,7 @@
   <!--[if lt IE 8]>
   <script src="../res/js/modernizr.min.js"></script>
   <![endif]-->
+  <link rel="stylesheet" href="../res/css/erbgc-shared.css">
 </head>
 
 <style>
@@ -139,7 +140,7 @@
 </style>
 
 
-<body id="page-top">
+<body id="page-top" class="erbgc-site">
   <!-- Navigation Start -->
   <nav id="navigation" class="navbar navbar-fixed-top navbar-dark">
     <div class="container">
@@ -162,16 +163,12 @@
         <div id="navbar" class="navbar-collapse collapse col-lg-9 pull-right">
           <ul class="nav navbar-nav font-family-alt letter-spacing-1 text-uppercase font-weight-700">
             <li><a href="/" class="line-height-unset">About</a></li>
-            <li><a href="#page-top" class="page-scroll">Who's Coming</a></li>
-            <li><a href="/Format-Fees-Prizes/" class="line-height-unset">Format-Fees-Prizes</a></li>
-            <li><a href="/Schedule/" class="line-height-unset">Schedule</a></li>
+            <li><a href="/Who's Coming/" class="line-height-unset" aria-current="page">Who's Coming</a></li>
+            <li><a href="/Fees-Prizes/" class="line-height-unset">Fees &amp; Prizes</a></li>
+            <li><a href="/Schedule-Format/" class="line-height-unset">Schedule &amp; Format</a></li>
             <li><a href="/Accommodation/" class="line-height-unset">Accommodation</a></li>
             <li><a href="/Charity/" class="line-height-unset">Charity</a></li>
-            <li class="bg-base-color">
-              <a href="/register/" class="line-height-unset width-100">
-                Register
-              </a>
-            </li>
+            <li class="bg-base-color"><a href="/register/" class="line-height-unset">Register</a></li>
           </ul>
         </div>
         <!-- //.navbar-collapse -->
@@ -187,9 +184,7 @@
     <div class="container">
         <div class="row no-padding-rl">
             <div class="col-md-12">
-                <h2 class="font-family-alt font-weight-700 sm-title-large title-extra-large-2 text-gray-dark-2">Who's Coming</h2>
-                <span class="bg-base-color xs-margin-6 xs-no-margin-rl margin-3 no-margin-rl separator-line-extra-thick-long"></span>
-                <br>
+                <h2 class="font-family-alt font-weight-700 sm-title-large title-extra-large-2 text-gray-dark-2 erbgc-page-title">Who's Coming</h2>
             </div>
         </div>
 
@@ -366,34 +361,18 @@
 
 
   <!-- Footer Start -->
-  <footer class="footer bg-white">
+  <footer class="footer bg-white erbgc-footer">
     <div class="container">
-      <div class="row">
-        <div class="col-sm-4">
-          <div class="footer-logo xs-text-center">
-            <img src="res/images/logos/logo.png" alt="">
-          </div>
-          <!-- //.footer-logo -->
-          <p class="disclaimer xs-text-center">
-            English Riviera Backgammon Congress February 2027.
-          </p>
-          <!-- //.disclaimer -->
+      <div class="erbgc-footer-main">
+        <div class="erbgc-footer-identity">
+          <img src="../res/images/logos/logo.png" alt="English Riviera Backgammon Congress" class="erbgc-footer-logo">
+          <p class="erbgc-footer-dates">19th to 21st February 2027</p>
         </div>
-        <!-- //.col-sm-4 -->
-
-        <div class="col-sm-8">
-          <div class="footer-social text-right">
-            <ul class="list-inline list-unstyled no-margin xs-text-center xs-title-small title-medium">
-              <li><a href="https://www.facebook.com/profile.php?id=61561683158823"><i class="fa fa-facebook"></i></a></li>
-            </ul>
-          </div>
-          <!-- //.footer-social -->
-        </div>
-        <!-- //.col-sm-8 -->
+        <a class="erbgc-footer-facebook" href="https://www.facebook.com/profile.php?id=61561683158823"><i class="fa fa-facebook erbgc-facebook-icon" aria-hidden="true"></i><span>Follow us on Facebook</span></a>
       </div>
-      <!-- //.row -->
+      <hr class="erbgc-footer-divider">
+      <p class="erbgc-footer-copyright">English Riviera Backgammon Congress 2027</p>
     </div>
-    <!-- //.container -->
   </footer>
   <!-- //Footer End -->
 

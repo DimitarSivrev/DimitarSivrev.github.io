@@ -12,7 +12,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
   <!-- Title, icon, description and keywords -->
-  <title>Register | ERGBC</title>
+  <title>Register | ERBGC</title>
   <link rel="shortcut icon" href="../res/images/favicon.ico">
   <meta name="description" content="Register for ERBGC, English Riviera Backgammon Congress.">
   <meta name="keywords" content="English, Riviera, Backgammon, Congress">
@@ -41,9 +41,10 @@
   <!--[if lt IE 8]>
   <script src="../res/js/modernizr.min.js"></script>
   <![endif]-->
+  <link rel="stylesheet" href="../res/css/erbgc-shared.css">
 </head>
 
-<body id="page-top">
+<body id="page-top" class="erbgc-site">
   <!-- Navigation Start -->
   <nav id="navigation" class="navbar navbar-fixed-top navbar-dark">
     <div class="container">
@@ -67,12 +68,11 @@
           <ul class="nav navbar-nav font-family-alt letter-spacing-1 text-uppercase font-weight-700">
             <li><a href="/" class="line-height-unset">About</a></li>
             <li><a href="/Who's Coming/" class="line-height-unset">Who's Coming</a></li>
-            <li><a href="/Format-Fees-Prizes/" class="line-height-unset">Format-Fees-Prizes</a></li>
-            <li><a href="/Schedule/" class="line-height-unset">Schedule</a></li>
+            <li><a href="/Fees-Prizes/" class="line-height-unset">Fees &amp; Prizes</a></li>
+            <li><a href="/Schedule-Format/" class="line-height-unset">Schedule &amp; Format</a></li>
             <li><a href="/Accommodation/" class="line-height-unset">Accommodation</a></li>
             <li><a href="/Charity/" class="line-height-unset">Charity</a></li>
-            <li><a href="#page-top" class="page-scroll">Register</a></li>
-
+            <li class="bg-base-color"><a href="/register/" class="line-height-unset" aria-current="page">Register</a></li>
           </ul>
         </div>
         <!-- //.navbar-collapse -->
@@ -103,7 +103,7 @@
   
   <!-- Registration Section Start -->
   <section id="registration" class="container my-5">
-    <h2 class="text-center">Register for the Backgammon Congress</h2>
+    <h2 class="text-center erbgc-page-title">Register for the Backgammon Congress</h2>
     <div class="row justify-content-center">
       <div class="col-md-8">
         <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdRpuBEcJbLFG_S53vChOShSRDDX9LDsK7-UowbqT9mWgiiTA/viewform?embedded=true" width="640" height="1156" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
@@ -208,34 +208,18 @@
 
 
   <!-- Footer Start -->
-  <footer class="footer bg-white">
+  <footer class="footer bg-white erbgc-footer">
     <div class="container">
-      <div class="row">
-        <div class="col-sm-4">
-          <div class="footer-logo xs-text-center">
-            <img src="res/images/logos/logo.png" alt="">
-          </div>
-          <!-- //.footer-logo -->
-          <p class="disclaimer xs-text-center">
-            English Riviera Backgammon Congress February 2027.
-          </p>
-          <!-- //.disclaimer -->
+      <div class="erbgc-footer-main">
+        <div class="erbgc-footer-identity">
+          <img src="../res/images/logos/logo.png" alt="English Riviera Backgammon Congress" class="erbgc-footer-logo">
+          <p class="erbgc-footer-dates">19th to 21st February 2027</p>
         </div>
-        <!-- //.col-sm-4 -->
-
-        <div class="col-sm-8">
-          <div class="footer-social text-right">
-            <ul class="list-inline list-unstyled no-margin xs-text-center xs-title-small title-medium">
-              <li><a href="https://www.facebook.com/profile.php?id=61561683158823"><i class="fa fa-facebook"></i></a></li>
-            </ul>
-          </div>
-          <!-- //.footer-social -->
-        </div>
-        <!-- //.col-sm-8 -->
+        <a class="erbgc-footer-facebook" href="https://www.facebook.com/profile.php?id=61561683158823"><i class="fa fa-facebook erbgc-facebook-icon" aria-hidden="true"></i><span>Follow us on Facebook</span></a>
       </div>
-      <!-- //.row -->
+      <hr class="erbgc-footer-divider">
+      <p class="erbgc-footer-copyright">English Riviera Backgammon Congress 2027</p>
     </div>
-    <!-- //.container -->
   </footer>
   <!-- //Footer End -->
 

@@ -1,0 +1,229 @@
+/* ERBGC shared components: scoped to the principal public pages. */
+
+:is(#format-fees-prizes, #schedule .format-transfer) { color: #222; font-size: 16px; line-height: 1.65; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-section { background:#f3f3f3; border:1px solid #ddd; border-radius:10px; overflow:hidden; margin-bottom:18px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-heading { background:#DD1F3A; color:white; padding:11px 15px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-heading h2 { color:inherit; margin:0; font-size:20px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-content { padding:14px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-card { background:#fff; border:1px solid #ddd; border-left:4px solid #DD1F3A; border-radius:7px; padding:13px; margin-bottom:12px; min-width:0; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-card h3 { font-size:20px; color:#222; margin:0 0 9px; font-weight:700; }
+:is(#format-fees-prizes, #schedule .format-transfer) li { margin-bottom:7px; }
+:is(#format-fees-prizes, #schedule .format-transfer) ul:not(.list-unstyled) { padding-left:22px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-table-wrap { overflow-x:auto; margin:8px 0 12px; }
+:is(#format-fees-prizes, #schedule .format-transfer) table { width:100%; border-collapse:collapse; font-size:14px; }
+:is(#format-fees-prizes, #schedule .format-transfer) th { background:#292929; color:#fff; }
+:is(#format-fees-prizes, #schedule .format-transfer) th,:is(#format-fees-prizes, #schedule .format-transfer) td { padding:9px 7px; border:1px solid #ddd; text-align:left; }
+:is(#format-fees-prizes, #schedule .format-transfer) tbody tr:nth-child(odd) { background:#fff; }
+:is(#format-fees-prizes, #schedule .format-transfer) tbody tr:nth-child(even) { background:#f5f5f5; }
+:is(#format-fees-prizes, #schedule .format-transfer) .btn { white-space:normal; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-diagram { max-width:680px; margin:10px auto; }
+:is(#format-fees-prizes, #schedule .format-transfer) svg { width:100%; height:auto; display:block; }
+:is(#format-fees-prizes, #schedule .format-transfer) svg text { font-family:Arial,sans-serif; font-size:18px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .box-label { fill:white; text-anchor:middle; font-weight:bold; }
+:is(#format-fees-prizes, #schedule .format-transfer) .route-label { fill:#222; }
+:is(#format-fees-prizes, #schedule .format-transfer) figcaption { font-size:14px; margin-top:10px; }
+@media(max-width:767px) {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-grid { grid-template-columns:1fr; gap:0; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-content { padding:12px; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-card { padding:12px; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-diagram { margin-left:-8px; margin-right:-8px; }
+ :is(#format-fees-prizes, #schedule .format-transfer) th,:is(#format-fees-prizes, #schedule .format-transfer) td { padding:6px 4px; font-size:12px; overflow-wrap:anywhere; }
+}
+@media print {
+ #navigation,#event-banner,#home-bg-parallax,footer,.scroll-to-top { display:none!important; }
+ :is(#format-fees-prizes, #schedule .format-transfer) { width:100%; padding:0; font-size:11pt; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-grid { display:block; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-section { overflow:visible; background:white; border:0; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-heading { background:white; color:black; border-bottom:2px solid #555; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-card { break-inside:avoid; border:1px solid #bbb; }
+ :is(#format-fees-prizes, #schedule .format-transfer) h2,:is(#format-fees-prizes, #schedule .format-transfer) h3 { break-after:avoid; }
+ :is(#format-fees-prizes, #schedule .format-transfer) table,:is(#format-fees-prizes, #schedule .format-transfer) figure { break-inside:avoid; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-table-wrap { overflow:visible; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-diagram { max-width:390px; }
+ :is(#format-fees-prizes, #schedule .format-transfer) svg rect { fill:white; stroke:#333; }
+ :is(#format-fees-prizes, #schedule .format-transfer) svg .box-label { fill:black; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .btn { border:1px solid #555; }
+}
+
+/* Hybrid layout keeps text compact and gives diagrams and tables room. */
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-three { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; margin-bottom:18px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-three > .fp-card { margin-bottom:0; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-top > .fp-section { box-shadow:0 4px 8px rgba(0,0,0,.1); margin-bottom:0; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-top { margin-bottom:24px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-sunday { display:grid; grid-template-columns:1fr; gap:20px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-sunday > div { min-width:0; }
+@media(min-width:1200px) {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-sunday { grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); }
+}
+@media(max-width:991px) {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-grid:not(.fp-three) { grid-template-columns:1fr; }
+}
+@media(max-width:767px) {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-three { grid-template-columns:1fr; gap:18px; }
+}
+@media print {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-three,:is(#format-fees-prizes, #schedule .format-transfer) .fp-sunday { display:block; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-top > .fp-section { box-shadow:none; }
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-three > .fp-card { margin-bottom:15px; }
+}
+
+/* Compact cards and consistent information pictograms. */
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-top { align-items:start; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-inline-icon { width:17px; margin-right:6px; color:#555; font-size:14px; }
+:is(#format-fees-prizes, #schedule .format-transfer) { line-height:1.55; }
+:is(#format-fees-prizes, #schedule .format-transfer) p { margin-bottom:9px; }
+:is(#format-fees-prizes, #schedule .format-transfer) ul { margin-bottom:10px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-card { box-shadow:0 2px 5px rgba(0,0,0,.06); }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-section { box-shadow:0 3px 7px rgba(0,0,0,.07); }
+:is(#format-fees-prizes, #schedule .format-transfer) li { position:relative; padding-left:23px; list-style:none; }
+:is(#format-fees-prizes, #schedule .format-transfer) li > .fa { position:absolute; left:0; top:.25em; width:17px; font-size:14px; line-height:1.3; text-align:center; color:#555; }
+:is(#format-fees-prizes, #schedule .format-transfer) ul:not(.list-unstyled) { padding-left:0; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-card p:last-child,:is(#format-fees-prizes, #schedule .format-transfer) .fp-card ul:last-child { margin-bottom:0; }
+@media print {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-card,:is(#format-fees-prizes, #schedule .format-transfer) .fp-section { box-shadow:none; }
+}
+
+/* Targeted hierarchy and prize presentation. */
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-heading h2 { text-transform:uppercase; font-weight:700; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-flight { text-transform:uppercase; }
+:is(#format-fees-prizes, #schedule .format-transfer) li.fp-pool-restriction { padding-left:23px; margin-top:-4px; font-style:normal; color:#555; font-size:.95em; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-prize-notice { padding:9px 12px; margin-bottom:14px; background:#fff; border-left:3px solid #DD1F3A; border-radius:4px; }
+:is(#format-fees-prizes, #schedule .format-transfer) .fp-slc-prizes { width:40%; margin:0 auto; }
+@media(max-width:767px) {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-slc-prizes { width:100%; }
+}
+@media print {
+ :is(#format-fees-prizes, #schedule .format-transfer) .fp-prize-notice { border-color:#555; }
+}
+
+/* Expandable schedule components. */
+  #individual-schedules { margin-top: 4rem; }
+  #individual-schedules .schedule-controls { margin: 2rem 0; }
+  #individual-schedules .schedule-controls button { margin: 5px; white-space: normal; }
+  #individual-schedules .tournament-group { margin-bottom: 24px; border: 1px solid #ddd; border-radius: 10px; overflow: hidden; background: #f3f3f3; }
+  #individual-schedules .tournament-group > .card-header { background: #DD1F3A; color: #fff; }
+  #individual-schedules .tournament-group h3 { margin: 0; color: inherit; font-size: 2rem; }
+  #individual-schedules .tournament-group-body { padding: 14px; }
+  #individual-schedules .tournament-schedule { margin: 0 0 10px; border: 1px solid #ddd; border-left: 4px solid #DD1F3A; border-radius: 7px; background: #fff; }
+  #individual-schedules .tournament-schedule:last-child { margin-bottom: 0; }
+  #individual-schedules summary { position: relative; padding: 14px 45px 14px 14px; cursor: pointer; color: #222; font-weight: 700; list-style: none; }
+  #individual-schedules summary::-webkit-details-marker { display: none; }
+  #individual-schedules summary::after { content: ''; position: absolute; right: 18px; top: 50%; width: 10px; height: 10px; border-right: 3px solid #DD1F3A; border-bottom: 3px solid #DD1F3A; transform: translateY(-70%) rotate(45deg); }
+  #individual-schedules details[open] > summary::after { transform: translateY(-20%) rotate(225deg); }
+  #individual-schedules summary:focus-visible { outline: 2px solid #DD1F3A; outline-offset: -2px; }
+  #individual-schedules .tournament-content { padding: 0 14px 14px; }
+  #individual-schedules table { margin-bottom: 0; font-size: 1.4rem; }
+  #individual-schedules table th { background: #292929; color: #fff; }
+  #individual-schedules table tbody tr:nth-child(odd) { background: #fff; }
+  #individual-schedules table tbody tr:nth-child(even) { background: #f5f5f5; }
+  #individual-schedules .scheduling-note { padding: 15px; margin-top: 14px; background: #fff; border: 1px solid #ddd; border-radius: 7px; }
+  #individual-schedules .general-scheduling { background: #f3f3f3; border-left: 4px solid #DD1F3A; padding: 20px; }
+  #individual-schedules .scheduling-note h4 { margin: 0 0 10px; color: #222; font-weight: 700; }
+  #individual-schedules .scheduling-note p:last-child { margin-bottom: 0; }
+  @media (max-width: 600px) {
+    #individual-schedules .tournament-group-body { padding: 9px; }
+    #individual-schedules .tournament-content { padding: 0 9px 9px; }
+    #individual-schedules table { font-size: 1.3rem; }
+  }
+  @media print {
+    #navigation, .schedule-controls, #event-banner, #home-bg-parallax, .footer, .scroll-to-top { display: none !important; }
+    #schedule { width: 100%; padding: 0; margin: 0; }
+    #schedule .card { transform: none; box-shadow: none; }
+    #schedule .tournament-schedule { break-inside: avoid; page-break-inside: avoid; }
+    #schedule .tournament-schedule::details-content { display: block; content-visibility: visible; }
+    #schedule .tournament-content { display: block !important; }
+    #schedule .table-responsive { overflow: visible; }
+    #schedule table { break-inside: avoid; page-break-inside: avoid; }
+    #schedule h2, #schedule h3, #schedule summary { break-after: avoid; }
+    #individual-schedules .tournament-group { overflow: visible; border: 0; background: #fff !important; }
+    #individual-schedules .tournament-group > .card-header,
+    #individual-schedules table th,
+    #individual-schedules table tbody tr { background: #fff !important; color: #000 !important; }
+    #individual-schedules .tournament-group-body { padding: 0; }
+    #individual-schedules .tournament-schedule { border: 1px solid #bbb; }
+    #individual-schedules summary::after { display: none; }
+    #individual-schedules .scheduling-note { break-inside: avoid; page-break-inside: avoid; background: #fff !important; border-color: #bbb; }
+  }
+
+/* Shared public navigation and visual conventions. */
+.erbgc-site { --erbgc-red:#DD1F3A; }
+.erbgc-site #navigation { background:#000; }
+.erbgc-site #navigation .container { display:block; height:auto; min-height:72px; }
+.erbgc-site #navigation .navbar-brand { height:72px; line-height:72px!important; }
+.erbgc-site #navigation .navbar-brand img { max-width:175px; max-height:43px; top:15px; }
+.erbgc-site #navigation a[aria-current="page"] { text-decoration:underline; text-underline-offset:6px; }
+.erbgc-site #navigation .navbar-nav > li { padding:8px 9px; }
+.erbgc-site #navigation .navbar-nav > li > a { font-size:12px; letter-spacing:.5px; white-space:nowrap; }
+.erbgc-site #navigation .navbar-nav > li.bg-base-color { background:var(--erbgc-red); }
+.erbgc-site .erbgc-page-title { text-align:center!important; color:#222; font-size:32px!important; font-weight:700; line-height:1.25; margin:0 0 24px!important; text-transform:none; }
+.erbgc-site .erbgc-section-heading { background:var(--erbgc-red); color:#fff; font-weight:700; text-align:center; text-transform:uppercase; padding:11px 15px; border-radius:8px 8px 0 0; }
+.erbgc-site :is(.fp-heading, .tournament-group > .card-header) { background:var(--erbgc-red); color:#fff; text-align:center; padding:11px 15px; }
+.erbgc-site :is(.fp-heading h2, .tournament-group > .card-header h3) { font-size:20px; font-weight:700; text-transform:uppercase; margin:0; color:inherit; text-align:center; }
+.erbgc-site :is(.btn-base-color, .btn-outline-base-color) { padding:10px 16px; font-weight:700; font-size:13px; line-height:1.4; white-space:normal; max-width:100%; }
+.erbgc-site .btn-base-color { background:var(--erbgc-red); border:1px solid var(--erbgc-red); color:#fff; }
+.erbgc-site .btn-outline-base-color { background:transparent; border:1px solid var(--erbgc-red); color:var(--erbgc-red); }
+.erbgc-site :is(.btn-base-color,.btn-outline-base-color):focus-visible { outline:2px solid #222; outline-offset:3px; }
+.erbgc-site .erbgc-crosslink { display:inline-block; text-align:center; }
+.erbgc-site .footer-logo img { max-width:180px; height:auto; }
+.erbgc-site #event-banner { padding-top:38px; padding-bottom:38px; }
+.erbgc-site footer { padding-top:30px; padding-bottom:30px; }
+.erbgc-site #participants > .container > .row:first-child .separator-line-extra-thick-long { margin-left:auto; margin-right:auto; }
+.erbgc-site #charity .card-header > h3 { font-weight:700; text-transform:uppercase; font-size:20px; margin:0; }
+.erbgc-site #charity .card-header .charity-year { text-transform:none; }
+.erbgc-site #registration iframe { max-width:100%; }
+#schedule > .erbgc-page-title { margin-bottom:32px!important; }
+#schedule .format-transfer .fp-sunday { align-items:start; }
+#schedule .format-transfer .fp-three { align-items:start; }
+#schedule > #individual-schedules > p .btn { white-space:normal; max-width:100%; }
+@media(min-width:1200px) {
+ .erbgc-site #navigation > .container > .row { display:flex; align-items:center; }
+ .erbgc-site #navigation .navbar-header { flex:0 0 185px; width:185px; }
+ .erbgc-site #navigation .navbar-collapse { flex:1; width:auto; padding:0; }
+ .erbgc-site #navigation .navbar-nav { display:flex; justify-content:flex-end; align-items:center; float:none; margin:0; }
+ .erbgc-site #navigation .navbar-toggle { display:none; }
+}
+@media(max-width:1199px) {
+ .erbgc-site #navigation .navbar-header { float:none; width:100%; }
+ .erbgc-site #navigation .navbar-toggle { display:block; margin-top:19px; margin-bottom:18px; }
+ .erbgc-site #navigation .navbar-collapse { float:none!important; width:100%; clear:both; }
+ .erbgc-site #navigation .navbar-collapse.collapse:not(.in) { display:none!important; }
+ .erbgc-site #navigation .navbar-collapse.in { display:block!important; overflow-y:auto!important; max-height:calc(100vh - 72px); }
+ .erbgc-site #navigation .navbar-nav { float:none!important; margin:5px 0 12px; display:block; }
+ .erbgc-site #navigation .navbar-nav > li { float:none; display:block; padding:8px 12px; }
+ .erbgc-site #navigation .navbar-nav > li > a { display:block; padding:5px 0; font-size:14px; }
+}
+@media(max-width:767px) {
+ .erbgc-site .erbgc-page-title { font-size:27px!important; }
+ .erbgc-site #navigation .navbar-brand img { max-width:175px; }
+ .erbgc-site #event-banner { padding:25px 0; }
+}
+@media print {
+ .erbgc-site #navigation { display:none!important; }
+ .erbgc-site :is(.fp-heading,.tournament-group > .card-header,.erbgc-section-heading) { background:#fff!important; color:#000!important; }
+ .erbgc-site .erbgc-crosslink { border-color:#555; color:#000; }
+}
+
+/* Balanced schedule controls and compact shared footer. */
+#schedule #individual-schedules > h2 { margin:0 0 18px; }
+#schedule #individual-schedules > p.text-center { margin:0 0 18px; }
+#schedule #individual-schedules > .schedule-controls { margin:0 0 18px; }
+.erbgc-site footer.erbgc-footer { padding:22px 0 16px; background:#fff; color:#333; }
+.erbgc-footer .erbgc-footer-main { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.erbgc-footer .erbgc-footer-identity { text-align:left; }
+.erbgc-footer .erbgc-footer-logo { display:block; width:150px; height:auto; }
+.erbgc-footer .erbgc-footer-dates { margin:8px 0 0; font-size:14px; line-height:1.5; }
+.erbgc-footer .erbgc-footer-facebook { display:inline-flex; align-items:center; gap:10px; color:#DD1F3A; font-weight:700; font-size:15px; line-height:1.5; }
+.erbgc-footer .erbgc-footer-facebook:hover { text-decoration:underline; }
+.erbgc-footer .erbgc-footer-facebook:focus-visible { outline:2px solid #DD1F3A; outline-offset:4px; }
+/* FA6's solid font lacks this brand glyph. Use the already-loaded FA4 font only here. */
+.erbgc-footer .erbgc-facebook-icon { font-family:FontAwesome; font-weight:400; font-style:normal; font-size:24px; line-height:1; }
+.erbgc-footer .erbgc-facebook-icon::before { font-family:FontAwesome; font-weight:400; }
+.erbgc-footer .erbgc-footer-divider { border:0; border-top:1px solid #ddd; margin:16px 0 12px; }
+.erbgc-footer .erbgc-footer-copyright { text-align:center; font-size:13px; line-height:1.5; margin:0; }
+@media(max-width:767px) {
+ .erbgc-footer .erbgc-footer-main { flex-direction:column; gap:16px; }
+ .erbgc-footer .erbgc-footer-identity { text-align:center; }
+ .erbgc-footer .erbgc-footer-logo { margin:0 auto; }
+}
